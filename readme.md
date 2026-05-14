@@ -222,14 +222,5 @@ langgraph>=0.2.0
 python-dotenv>=1.0.0
 ```
 
----
 
-## License
 
-MIT — free to use, modify, and distribute.
-
----
-
-## Author
-
-Built with ❤️ using Mistral AI + LangGraph + Streamlit.
